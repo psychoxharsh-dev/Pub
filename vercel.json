@@ -1,0 +1,6 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/pg/:path*", "destination": "https://cash-flix-dytv.onrender.com/pg/:path*" }
+  ]
+}
